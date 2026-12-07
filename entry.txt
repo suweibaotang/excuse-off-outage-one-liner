@@ -1,0 +1,1 @@
+The outage was caused by a single semicolon that had been quietly holding the entire system together since 2019.
